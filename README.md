@@ -4,7 +4,8 @@ Aerospace engineer working on computational engineering — CFD, multiphysics si
 composite structures and high-performance computing.
 
 - **BEng Aerospace Engineering** — University of Bristol
-- **Incoming MSc Advanced Computational Methods** — Imperial College London
+- **Incoming MSc Advanced Computational Methods for Aeronautics, Flow Management
+  and Fluid-Structure Interaction** — Imperial College London
 - ANSYS Fluent · Abaqus · MATLAB · Python · C++ · SYCL · FPGA computing
 - Interested in aerospace, propulsion, CFD, simulation and numerical methods
 
