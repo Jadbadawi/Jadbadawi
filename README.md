@@ -55,6 +55,25 @@ the repository, and it is written up rather than hidden.
 
 ---
 
+## Society work
+
+### 🚀 Rocket Airbrake and Fin Aerodynamics — HyPower Bristol, EuRoC 2025
+
+External aerodynamics for Project Waxwing, a student-built liquid rocket: a 25 case
+Star-CCM+ sweep of airbrake deployment against velocity, run to give the brake
+controller a real drag map rather than an assumed one, plus the section and planform
+selection for the composite fins.
+
+Verified against a Prandtl-Schlichting boundary-layer calculation and cross-checked
+against a MATLAB panel method. No wind tunnel data was available, so it is reported
+as **verified but not validated**, and the modelling assumptions are listed rather
+than buried. Society work, so there is no public repository:
+[read the case study](https://jadelbadaoui.com/projects/waxwing-airbrake-aerodynamics).
+
+`Star-CCM+` · `RANS` · `realizable k-ε` · `Autodesk Inventor` · `MATLAB` · `Abaqus`
+
+---
+
 ## In progress
 
 **FPGA clustering acceleration** — performance engineering and FPGA-oriented optimisation
